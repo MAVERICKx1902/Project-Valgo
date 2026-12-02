@@ -1,0 +1,44 @@
+# Unity generated directories
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+Valgo-HDRP/[Ll]ibrary/
+Valgo-HDRP/[Tt]emp/
+Valgo-HDRP/[Oo]bj/
+Valgo-HDRP/[Bb]uild/
+Valgo-HDRP/[Bb]uilds/
+Valgo-HDRP/[Ll]ogs/
+Valgo-HDRP/[Uu]ser[Ss]ettings/
+Valgo-HDRP/[Mm]emoryCaptures/
+Valgo-HDRP/Assets/_RawDownloads/
+Valgo-HDRP/Assets/_RawDownloads.meta
+
+# Visual Studio / JetBrains Rider / VSCode
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Release archives & OS junk
+Releases/
+*.zip
+.DS_Store
+Thumbs.db
